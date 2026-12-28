@@ -1,5 +1,4 @@
 
-```markdown
 # KNOWN_ISSUES.md
 
 # Known Issues & Design Trade-offs
