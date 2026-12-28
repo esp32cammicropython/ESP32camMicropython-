@@ -1,5 +1,4 @@
 
-```markdown
 # ARCHITECTURE.md
 
 # Architecture & Design Decisions
