@@ -1,0 +1,85 @@
+{
+  "app": {
+    "mode": "streamer_async"
+  },
+  "wifi": {
+    "mode": "sta",
+    "sta": {
+      "ssid": "YOUR_WIFI_SSID",
+      "password": "YOUR_WIFI_PASSWORD",
+      "hostname": "esp32cam",
+      "reconnect": true
+    },
+    "ap": {
+      "ssid": "ESP32CAM-Stream",
+      "password": "",
+      "channel": 1
+    }
+  },
+  "camera": {
+    "frame_size": "SVGA",
+    "quality": 85,
+    "hmirror": false,
+    "vflip": false
+  },
+  "ntp": {
+    "enabled": true,
+    "timezone_offset": 0
+  },
+  "motion": {
+    "threshold": 1500,
+    "cooldown_seconds": 10,
+    "check_interval_ms": 500
+  },
+  "timelapse": {
+    "interval_seconds": 300
+  },
+  "battery": {
+    "enabled": false,
+    "adc_pin": 35,
+    "divider_ratio": 2.0,
+    "min_voltage": 3.0,
+    "max_voltage": 4.2,
+    "low_threshold": 20
+  },
+  "webhook": {
+    "enabled": false,
+    "url": "",
+    "timeout": 10
+  },
+  "mqtt": {
+    "enabled": false,
+    "broker": "",
+    "port": 1883,
+    "topic_prefix": "home/esp32cam",
+    "client_id": "esp32cam_001"
+  },
+  "sd": {
+    "enabled": true,
+    "mount_point": "/sd",
+    "gallery_dir": "/sd/captures"
+  },
+  "led": {
+    "enabled": true,
+    "gpio": 4,
+    "flash_on_capture": false
+  },
+  "httpd": {
+    "enabled": true,
+    "port": 80,
+    "stream_enabled": true,
+    "api_enabled": true
+  },
+  "board": {
+    "variant": "ai_thinker",
+    "psram": true
+  },
+  "doorbell": {
+    "wake_gpio": null
+  },
+  "tank_monitor": {
+    "use_ultrasonic": false,
+    "sleep_seconds": 21600,
+    "sleep_mode": "light"
+  }
+}
