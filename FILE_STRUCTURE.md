@@ -1,5 +1,4 @@
 
-```markdown
 # FILE_STRUCTURE.md
 
 # File Structure
